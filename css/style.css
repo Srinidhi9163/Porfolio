@@ -1,0 +1,303 @@
+/* 🌙 GLOBAL DARK THEME */
+body {
+    background-color: #0f172a;
+    /* deep navy */
+    color: #e2e8f0;
+    /* soft white */
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #020617 !important;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: #38bdf8 !important;
+}
+
+.nav-link {
+    color: #cbd5f5 !important;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #38bdf8 !important;
+}
+
+/* HERO SECTION */
+section.bg-light {
+    background: linear-gradient(135deg, #020617, #0f172a) !important;
+    color: #e2e8f0;
+}
+
+.display-4 {
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+.lead {
+    color: #94a3b8;
+}
+
+/* BUTTONS */
+.btn-primary {
+    background-color: #38bdf8;
+    border: none;
+    color: #020617;
+    font-weight: 500;
+}
+
+.btn-primary:hover {
+    background-color: #0ea5e9;
+}
+
+.btn-dark {
+    background-color: #1e293b;
+    border: none;
+}
+
+.btn-dark:hover {
+    background-color: #334155;
+}
+
+.btn-info {
+    background-color: #0ea5e9;
+    border: none;
+}
+
+.btn-info:hover {
+    background-color: #0284c7;
+}
+
+/* SKILLS SECTION */
+h2 {
+    color: #38bdf8;
+    font-weight: 600;
+}
+
+.row i {
+    margin-bottom: 10px;
+    transition: transform 0.3s;
+}
+
+.row i:hover {
+    transform: scale(1.2);
+}
+
+/* CARDS (for future pages) */
+.card {
+    background-color: #1e293b;
+    border: none;
+    border-radius: 10px;
+    color: #e2e8f0;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* FOOTER */
+footer {
+    background-color: #020617;
+    color: #94a3b8;
+}
+
+/* LINKS */
+a {
+    text-decoration: none;
+}
+
+/* FORM (for contact page later) */
+input,
+textarea {
+    background-color: #1e293b !important;
+    border: 1px solid #334155 !important;
+    color: white !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #94a3b8;
+}
+
+/* RESPONSIVE TOUCH */
+@media (max-width: 768px) {
+    .display-4 {
+        font-size: 28px;
+    }
+}
+
+/* Circle profile */
+.circle {
+    width: 80px;
+    height: 80px;
+    background: #38bdf8;
+    color: #020617;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 24px;
+    margin: auto;
+}
+
+/* Card spacing */
+.card p {
+    margin: 8px 0;
+}
+
+.profile-img {
+    width: 200px;
+    /* balanced size */
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #38bdf8;
+
+    display: block;
+    /* important for centering */
+    margin: 0 auto;
+    /* centers image */
+}
+
+/* Progress bar background fix for dark theme */
+.progress {
+    height: 20px;
+    background-color: #1e293b;
+    border-radius: 10px;
+}
+
+/* Skill text spacing */
+p i {
+    margin-right: 10px;
+    color: #38bdf8;
+}
+
+/* Section background same as other pages */
+section {
+    background-color: #0f172a;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+/* SKILL BOX DESIGN */
+.skill-box {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+/* ICON STYLE */
+.skill-box i {
+    font-size: 40px;
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+/* TEXT */
+.skill-box p {
+    margin: 0;
+    font-weight: 500;
+}
+
+/* HOVER EFFECT */
+.skill-box:hover {
+    transform: translateY(-8px);
+    background: #334155;
+}
+
+/* CATEGORY TITLE */
+.category-title {
+    color: #38bdf8;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* CONTACT ICONS */
+.contact-icons a {
+    margin: 15px;
+    font-size: 30px;
+    color: #38bdf8;
+    transition: 0.3s;
+}
+
+.contact-icons a:hover {
+    color: #0ea5e9;
+    transform: scale(1.2);
+}
+
+/* FORM CARD */
+.card {
+    background-color: #1e293b;
+    border: none;
+    border-radius: 10px;
+}
+
+/* PROJECT CARD */
+.project-card {
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.project-card img {
+    border-radius: 10px;
+}
+
+/* HOVER EFFECT */
+.project-card:hover {
+    transform: translateY(-8px);
+    background: #334155;
+}
+
+/* TEXT */
+.project-card h5 {
+    color: #38bdf8;
+}
+
+.project-card p {
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+/* TECH STACK TEXT */
+.tech {
+    font-size: 13px;
+    color: #38bdf8;
+    font-weight: 500;
+    margin-top: 5px;
+}
+
+/* PROJECT ICON */
+.project-icon {
+    font-size: 40px;
+    color: #38bdf8;
+}
+
+/* PROJECT CARD */
+.project-card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    background: #334155;
+}
+
+/* TECH TEXT */
+.tech {
+    font-size: 13px;
+    color: #38bdf8;
+    font-weight: 500;
+}
